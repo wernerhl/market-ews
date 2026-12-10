@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T05:59:07.609012",
-  "score": 65,
+  "updated": "2026-12-10T01:59:06.871472",
+  "score": 80,
   "counts": {
-    "green": 5,
-    "yellow": 3,
-    "red": 2,
+    "green": 7,
+    "yellow": 2,
+    "red": 1,
     "grey": 8
   },
   "indicators": [
@@ -101,10 +101,9 @@
       "name": "VVIX/VIX",
       "sub": "Vol of Vol",
       "tier": 2,
-      "val": 4.62,
+      "val": 4.79,
       "u": "",
       "h": [
-        5.74,
         6.11,
         6.07,
         5.74,
@@ -193,7 +192,8 @@
         4.78,
         4.68,
         4.54,
-        4.62
+        4.62,
+        4.79
       ],
       "g": [
         4.7,
@@ -207,17 +207,16 @@
       "desc": "Vol-of-vol ratio. Below 4.7 = maximum complacency, buy protection. Above 7.0 = panic. Speed of transition matters more than level.",
       "tv": "VVIX/VIX",
       "freq": "realtime",
-      "so": "red"
+      "so": "green"
     },
     {
       "id": "vt",
       "name": "VIX Term",
       "sub": "Structure",
       "tier": 2,
-      "val": -0.99,
+      "val": -1.35,
       "u": "",
       "h": [
-        -3.12,
         -4.19,
         -4.05,
         -3.23,
@@ -306,7 +305,8 @@
         -1.85,
         -0.87,
         -0.54,
-        -0.99
+        -0.99,
+        -1.35
       ],
       "g": [
         -20,
@@ -320,7 +320,7 @@
       "desc": "VIX minus VIX3M. Contango is normal. Sustained backwardation beyond 2-3 days = market pricing imminent event.",
       "tv": "VIX-VIX3M",
       "freq": "realtime",
-      "so": "yellow"
+      "so": "green"
     },
     {
       "id": "pc",
@@ -371,10 +371,9 @@
       "name": "SOX/SPX",
       "sub": "Semi Relative",
       "tier": 3,
-      "val": 1.231,
+      "val": 1.2714,
       "u": "",
       "h": [
-        1.5039,
         1.5743,
         1.5548,
         1.5627,
@@ -463,7 +462,8 @@
         1.3506,
         1.283,
         1.245,
-        1.231
+        1.231,
+        1.2714
       ],
       "g": [
         0.65,
@@ -487,7 +487,6 @@
       "val": 0.4904,
       "u": "",
       "h": [
-        0.4231,
         0.4196,
         0.4292,
         0.432,
@@ -576,6 +575,7 @@
         0.4736,
         0.4879,
         0.4881,
+        0.4904,
         0.4904
       ],
       "g": [
@@ -597,7 +597,7 @@
       "name": "DXY",
       "sub": "Dollar",
       "tier": 4,
-      "val": 104.77,
+      "val": 104.575,
       "u": "",
       "h": [
         99.89,
@@ -689,7 +689,7 @@
         104.9,
         104.64,
         104.74,
-        104.77
+        104.575
       ],
       "g": [
         90,
@@ -710,7 +710,7 @@
       "name": "Oil 60d",
       "sub": "Velocity",
       "tier": 4,
-      "val": -19.7,
+      "val": -20.6,
       "u": "%",
       "h": [
         35.6,
@@ -742,7 +742,7 @@
         -18.9,
         -18.5,
         -18.8,
-        -22.2
+        -23.2
       ],
       "g": [
         -30,
